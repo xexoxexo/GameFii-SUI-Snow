@@ -2,7 +2,7 @@
   "lockfileVersion": 1,
   "workspaces": {
     "": {
-      "name": "suiflap-frontend",
+      "name": "Gamefi-sui",
       "dependencies": {
         "@mysten/dapp-kit": "0.17.0",
         "@mysten/sui": "1.36.2",
